@@ -1,0 +1,62 @@
+{
+	"isSetup": true,
+	"store": {
+		"name": "ModaUI",
+		"description": "The architecture of premium commerce.",
+		"logo": "/logo.svg",
+		"favicon": "/favicon.ico",
+		"theme": {
+			"primaryColor": "#000000",
+			"secondaryColor": "#00ff88",
+			"accentColor": "#1d9bf0",
+			"template": "minimal"
+		},
+		"contact": {
+			"email": "hello@modaui.com",
+			"phone": "+1 (555) 000-0000",
+			"address": "San Francisco, CA"
+		},
+		"categories": ["本季新品", "高端裙装", "品牌大衣", "配饰鞋包"],
+		"products": [],
+		"features": {
+			"reviews": true,
+			"newsletter": true,
+			"countdown": false
+		}
+	},
+	"homePage": {
+		"hero": {
+			"title": "Architect Success.",
+			"subtitle": "We engineer digital assets for the top 1% of commerce visionaries.",
+			"ctaText": "Initiate Build",
+			"ctaLink": "/design"
+		},
+		"seo": {
+			"metaTitle": "ModaUI — Institutional Grade E-commerce",
+			"metaDescription": "The architecture of excellence. Premium storefronts engineered for performance and conversion."
+		},
+		"featuredCategories": [
+			{
+				"name": "Electronics",
+				"slug": "electronics",
+				"image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=800&q=80"
+			},
+			{
+				"name": "Fashion",
+				"slug": "fashion",
+				"image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=800&q=80"
+			},
+			{
+				"name": "Lifestyle",
+				"slug": "lifestyle",
+				"image": "https://images.unsplash.com/photo-1511497584788-876760111969?w=800&q=80"
+			}
+		],
+		"marketing": {
+			"adCopy": "",
+			"discount": "",
+			"popupContent": "",
+			"emailCopy": ""
+		}
+	}
+}
